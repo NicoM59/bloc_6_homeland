@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Modèles et Checkpoints (Trop lourds)
+*.pt
+*.safetensors
+*.joblib
+checkpoint-*/
+
+# Données (À garder en local uniquement)
+data/
+*.csv
+
+# Rapports volumineux (HTML interactifs)
+*.html
+
+# Python
+__pycache__/
+.venv/
+
+# Exclure les images et graphiques statiques
+*.png
+*.jpg
+*.jpeg
+*.gif
+reports/figures/
