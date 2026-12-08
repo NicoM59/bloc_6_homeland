@@ -24,7 +24,7 @@ def get_openrouter_client() -> OpenAI:
 
 
 def get_default_model() -> str:
-    return os.getenv("OPENROUTER_MODEL", "openai/gpt-4.1-mini")
+    return os.getenv("OPENROUTER_MODEL", "openrouter/free")
 
 
 def ask_llm(prompt: str, system_prompt: str | None = None) -> str:
@@ -42,7 +42,7 @@ def ask_llm(prompt: str, system_prompt: str | None = None) -> str:
         model=model_name,
         messages=messages,
         temperature=0.2,
-        max_tokens=20000
+        max_tokens=1000
     )
 
     return response.choices[0].message.content or ""
