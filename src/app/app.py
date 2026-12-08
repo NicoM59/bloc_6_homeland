@@ -530,7 +530,7 @@ def save_prediction_to_history(
 def render_probability_table(prob_df: pd.DataFrame) -> None:
     display_df = prob_df.copy()
     display_df["Probability"] = (display_df["Probability"] * 100).round(2).astype(str) + "%"
-    st.dataframe(display_df, use_container_width=True, hide_index=True)
+    st.dataframe(display_df, width='stretch', hide_index=True)
 
 
 def render_sample_text_buttons() -> str:
@@ -555,13 +555,13 @@ def render_sample_text_buttons() -> str:
     selected_sample = ""
 
     with col1:
-        if st.button("Load Schizophrenia-like sample", use_container_width=True):
+        if st.button("Load Schizophrenia-like sample", width='stretch'):
             selected_sample = sample_1
     with col2:
-        if st.button("Load Depression-like sample", use_container_width=True):
+        if st.button("Load Depression-like sample", width='stretch'):
             selected_sample = sample_2
     with col3:
-        if st.button("Load Bipolar-like sample", use_container_width=True):
+        if st.button("Load Bipolar-like sample", width='stretch'):
             selected_sample = sample_3
 
     return selected_sample
@@ -628,7 +628,7 @@ def build_sidebar() -> str:
         st.caption("Demo mode fallback enabled")
         st.caption(f"OpenRouter model: {get_default_model()}")
 
-        if st.button("Clear prediction history", use_container_width=True):
+        if st.button("Clear prediction history", width='stretch'):
             st.session_state.history = []
             st.success("History cleared.")
 
@@ -756,7 +756,7 @@ def render_predictions() -> None:
             index=0,
         )
 
-        analyze_clicked = st.button("Analyze Text", type="primary", use_container_width=True)
+        analyze_clicked = st.button("Analyze Text", type="primary", width='stretch')
 
     with right_col:
         st.markdown(
@@ -916,25 +916,25 @@ def render_monitoring() -> None:
 
     st.markdown("### Final Test Metrics")
     if final_test_df is not None:
-        st.dataframe(final_test_df, use_container_width=True, hide_index=True)
+        st.dataframe(final_test_df, width='stretch', hide_index=True)
     else:
         st.warning(f"Missing file: {FINAL_TEST_METRICS_PATH}")
 
     st.markdown("### Nested CV Summary")
     if nested_cv_df is not None:
-        st.dataframe(nested_cv_df, use_container_width=True, hide_index=True)
+        st.dataframe(nested_cv_df, width='stretch', hide_index=True)
     else:
         st.warning(f"Missing file: {NESTED_CV_SUMMARY_PATH}")
 
     st.markdown("### Normal CV Summary")
     if normal_cv_df is not None:
-        st.dataframe(normal_cv_df, use_container_width=True, hide_index=True)
+        st.dataframe(normal_cv_df, width='stretch', hide_index=True)
     else:
         st.warning(f"Missing file: {NORMAL_CV_SUMMARY_PATH}")
 
     st.markdown("### Global Clinical Review")
     if global_review_df is not None:
-        st.dataframe(global_review_df, use_container_width=True, hide_index=True)
+        st.dataframe(global_review_df, width='stretch', hide_index=True)
     else:
         st.warning(f"Missing file: {GLOBAL_CLINICAL_REVIEW_PATH}")
 
@@ -963,7 +963,7 @@ def render_chat() -> None:
         except Exception:
             st.session_state.qa_chain = None
 
-    if st.button("Clear chat", use_container_width=False):
+    if st.button("Clear chat", width='content'):
         st.session_state.chat_messages = []
         st.success("Chat cleared.")
 

@@ -42,7 +42,7 @@ def ask_llm(prompt: str, system_prompt: str | None = None) -> str:
         model=model_name,
         messages=messages,
         temperature=0.2,
-        max_tokens=25000
+        max_tokens=20000
     )
 
     return response.choices[0].message.content or ""

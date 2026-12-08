@@ -1,0 +1,8 @@
+model_name,run_name,label,recall,support
+bert-base-uncased,bert_base_raw,ADHD,0.8733333333333333,300
+bert-base-uncased,bert_base_raw,Anxiety,0.7916666666666666,288
+bert-base-uncased,bert_base_raw,Autism,0.8080357142857143,224
+bert-base-uncased,bert_base_raw,BPD,0.8765432098765432,243
+bert-base-uncased,bert_base_raw,Bipolar,0.7153284671532847,274
+bert-base-uncased,bert_base_raw,Depression,0.7255813953488373,215
+bert-base-uncased,bert_base_raw,schizophrenia,0.7346938775510204,147

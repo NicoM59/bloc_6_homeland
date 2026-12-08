@@ -1,0 +1,2 @@
+model_name,run_name,f1_macro,recall_macro,critical_recall,accuracy
+bert-base-uncased,bert_base_raw,0.7868371972962268,0.7893118091736285,0.7250111723521526,0.794795978710822

@@ -1,0 +1,8 @@
+streamlit
+streamlit-option-menu
+pandas
+scikit-learn
+joblib
+python-dotenv
+openai
+requests
