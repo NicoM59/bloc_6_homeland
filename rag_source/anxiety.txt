@@ -1,0 +1,6 @@
+=== CONDITION: ANXIETY DISORDERS (ICD-11: 6B00 - Generalized Anxiety Disorder) ===
+Clinical Definition: A mental health condition marked by excessive, uncontrollable worry, apprehension, and heightened physiological arousal persisting over months, often accompanied by physical tension and avoidance behaviors.
+Linguistic & Textual Markers in NLP: Catastrophizing language, repetitive "what if" scenarios, hyper-focus on future threats, somatic complaints (chest tightness, racing heart, insomnia), and frequent reassurance-seeking phrasing.
+Differential Diagnosis: Distinguished from Depression by future-oriented threat anticipation rather than past-oriented hopelessness and anhedonia. Distinguished from OCD or psychosis by the absence of fixed delusional beliefs, as the individual typically recognizes the excessiveness of their worry.
+Triage Priority & Model Context: Standard triage priority. Represents a high-volume baseline category that frequently co-occurs with Depression and BPD.
+Disclaimer: Non-diagnostic screening indicator designed solely to assist clinical triage and human review.

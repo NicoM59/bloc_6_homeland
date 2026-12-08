@@ -1,0 +1,6 @@
+=== CONDITION: AUTISM SPECTRUM DISORDER - ASD (ICD-11: 6A02) ===
+Clinical Definition: A neurodevelopmental condition characterized by persistent differences in social communication and reciprocal social interaction, alongside restricted, repetitive, and inflexible patterns of behavior, interests, or sensory processing.
+Linguistic & Textual Markers in NLP: Literal or highly precise phrasing, explicit discussion of social masking or exhaustion from social rules, sensory overload descriptions (noise, light, textures), deep focus on specific routines, and analytical self-reflection on social misunderstandings.
+Differential Diagnosis: Unlike Social Anxiety, social difficulties in Autism stem from differences in social-cognitive processing and sensory regulation rather than fear of negative evaluation alone. Unlike Schizoid or Schizophrenia spectrum presentations, ASD does not involve positive psychotic symptoms such as hallucinations or delusions.
+Triage Priority & Model Context: Standard triage priority. Requires careful distinction from ADHD and Social Anxiety in adult self-reported texts.
+Disclaimer: Non-diagnostic screening indicator designed solely to assist clinical triage and human review.

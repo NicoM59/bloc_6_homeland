@@ -1,0 +1,6 @@
+=== CONDITION: ADHD - ATTENTION DEFICIT HYPERACTIVITY DISORDER (ICD-11: 6A05) ===
+Clinical Definition: A persistent neurodevelopmental disorder characterized by a pattern of inattention, hyperactivity, and impulsivity that interferes with functioning or development across multiple settings.
+Linguistic & Textual Markers in NLP: Fragmented train of thought, rapid topic switching, frequent parenthetical remarks, expressions of chronic overwhelm, difficulty prioritizing tasks, time blindness, and mental restlessness.
+Differential Diagnosis: Unlike Anxiety disorders where distraction is driven by worry and fear, inattention in ADHD stems from executive dysfunction and difficulty regulating attention. Unlike Bipolar hypomania, impulsivity and restlessness are chronic from childhood rather than episodic.
+Triage Priority & Model Context: Standard triage priority. High lexical overlap with Anxiety and Depression due to frequent comorbidities and shared vocabulary around fatigue and overwhelm.
+Disclaimer: Non-diagnostic screening indicator designed solely to assist clinical triage and human review.

@@ -1,0 +1,6 @@
+=== CONDITION: BORDERLINE PERSONALITY DISORDER - BPD (ICD-11: 6D10.0 / Borderline Pattern) ===
+Clinical Definition: A pervasive pattern of instability in interpersonal relationships, self-image, and affect, accompanied by marked impulsivity, intense fear of abandonment, and chronic feelings of emptiness.
+Linguistic & Textual Markers in NLP: Emotional intensity and rapid affective shifts within the same text, black-and-white thinking (idealization vs. devaluation of others), acute fear of rejection or abandonment, identity confusion, and expressions of chronic inner emptiness.
+Differential Diagnosis: Crucial differential with Bipolar Disorder: mood shifts in BPD are typically reactive to interpersonal triggers and last hours to a few days, whereas Bipolar mood episodes (mania/hypomania/depression) are sustained over days to weeks and are less directly reactive to immediate relational events.
+Triage Priority & Model Context: Elevated clinical attention due to acute distress and self-harm risk indicators. High lexical proximity with Bipolar and Depression.
+Disclaimer: Non-diagnostic screening indicator designed solely to assist clinical triage and human review.

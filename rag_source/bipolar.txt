@@ -1,0 +1,6 @@
+=== CONDITION: BIPOLAR DISORDER (ICD-11: 6A60 / 6A61) ===
+Clinical Definition: A mood disorder characterized by recurrent episodes of significant mood disturbance, alternating between depressive episodes (low mood, loss of energy) and manic or hypomanic episodes (elevated or irritable mood, increased energy, decreased need for sleep, grandiosity).
+Linguistic & Textual Markers in NLP: Descriptions of cyclical energy crashes followed by bursts of productivity, racing thoughts, decreased sleep without fatigue, impulsive spending or grandiosity during highs, contrasted with severe psychomotor retardation during lows.
+Differential Diagnosis: Distinguished from Unipolar Depression by the lifetime presence of at least one manic or hypomanic episode. Distinguished from Schizophrenia by the episodic nature of any psychotic features, which occur exclusively during severe mood episodes.
+Triage Priority & Model Context: Critical Priority Class (monitored via Critical Recall). Minimizing false negatives is essential to prevent misdiagnosis as unipolar depression, which can lead to inappropriate treatment.
+Disclaimer: Non-diagnostic screening indicator designed solely to assist clinical triage and human review.

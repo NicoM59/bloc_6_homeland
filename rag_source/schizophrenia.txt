@@ -1,0 +1,6 @@
+=== CONDITION: SCHIZOPHRENIA (ICD-11: 6A20) ===
+Clinical Definition: A severe, chronic psychotic disorder characterized by disturbances in multiple mental modalities, including thinking (delusions, disorganized thought), perception (hallucinations), self-experience, cognition, volition, and affect.
+Linguistic & Textual Markers in NLP: Disorganized syntax, tangentiality or derailment between sentences, neologisms, persecutory or referential themes (feeling watched, controlled, or targeted), auditory or somatic hallucination reports, and flattened or incongruous emotional expression.
+Differential Diagnosis: Distinguished from Bipolar Disorder with psychotic features by the persistence of hallucinations or delusions outside of mood episodes. Distinguished from drug-induced psychosis by longitudinal persistence in the absence of substance intoxication or withdrawal.
+Triage Priority & Model Context: Critical Priority Class (monitored via Critical Recall). Highest priority for rapid human clinical review to reduce untreated psychosis duration.
+Disclaimer: Non-diagnostic screening indicator designed solely to assist clinical triage and human review.

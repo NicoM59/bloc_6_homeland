@@ -1,0 +1,6 @@
+=== CONDITION: DEPRESSIVE DISORDER (ICD-11: 6A70 / 6A71) ===
+Clinical Definition: A mood disorder characterized by persistent depressed mood or markedly diminished interest and pleasure in activities (anhedonia) lasting at least two weeks, accompanied by cognitive, behavioral, and neurovegetative symptoms.
+Linguistic & Textual Markers in NLP: High frequency of first-person singular pronouns ("I", "me", "my"), absolutist words ("always", "nothing", "never"), expressions of hopelessness, worthlessness, chronic fatigue, emotional numbness, and loss of motivation.
+Differential Diagnosis: Must be screened against Bipolar Depression (history of mania/hypomania) and grief reactions. Shares significant lexical overlap with Anxiety and BPD, making probability calibration essential for triage routing.
+Triage Priority & Model Context: High clinical prevalence; requires close monitoring for acute crisis or suicidal ideation signals during human review.
+Disclaimer: Non-diagnostic screening indicator designed solely to assist clinical triage and human review.
