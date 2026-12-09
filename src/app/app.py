@@ -144,8 +144,12 @@ def load_custom_css() -> None:
             max-width: 1450px;
         }
 
-        header, footer, #MainMenu {
+       footer, #MainMenu {
             visibility: hidden;
+        }
+
+        header[data-testid="stHeader"] {
+            background: transparent !important;
         }
 
         section[data-testid="stSidebar"] {
